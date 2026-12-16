@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/127.0.0.1_8080/website/thepinealguardiandeal.com/go/indexvsa2.html",
+      "permanent": false
+    }
+  ]
+}
