@@ -1,0 +1,25 @@
+.as-seen-frame {
+    display: block;
+    width: 100%;
+    height: calc(251px + 40.26vw);
+    border: 0;
+    background: transparent;
+    pointer-events: none;
+    user-select: none;
+}
+
+@media (min-width: 720px) {
+    .as-seen-frame { height: 445px; }
+}
+
+@media (min-width: 769px) {
+    .as-seen-frame { height: 385px; }
+}
+
+@media (min-width: 813px) {
+    .as-seen-frame { height: 280px; }
+}
+
+@media (min-width: 1634px) {
+    .as-seen-frame { height: 175px; }
+}

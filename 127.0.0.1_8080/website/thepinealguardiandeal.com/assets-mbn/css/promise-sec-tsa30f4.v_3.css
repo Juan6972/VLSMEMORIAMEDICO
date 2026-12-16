@@ -1,0 +1,250 @@
+.main {
+    .promise-sec p {
+        margin-bottom: 0;
+    }
+
+    .promise-sec__title {
+        font-family: inherit;
+    }
+
+    .promise-sec__quote p {
+        line-height: inherit;
+    }
+
+    .promise-sec {
+        font-family: "Mulish", sans-serif;
+        max-width: 1179px;
+        margin: 40px auto 0;
+        border-radius: 30px;
+        background: radial-gradient(39.65% 33.06% at 20.13% 71.69%, rgba(255, 255, 255, .2) 30%, rgba(217, 241, 241, .5) 100%), #fff;
+        overflow: hidden;
+    }
+
+    /* the copy under the last ATC box is the end of <main>; keep it off the footer */
+    .promise-sec:last-child {
+        margin-bottom: 40px;
+    }
+
+    .promise-sec__inner {
+        display: grid;
+        grid-template-columns: minmax(0, 529px) 537px;
+        grid-template-rows: auto 1fr;
+        grid-template-areas:
+            "intro quote"
+            "visual quote";
+        justify-content: space-between;
+        column-gap: 25px;
+        padding: 32px 43px 4px 45px;
+    }
+
+    .promise-sec__intro {
+        grid-area: intro;
+        padding-bottom: 7px;
+    }
+
+    .promise-sec__label {
+        font-size: 20px;
+        font-weight: 600;
+        line-height: 26px;
+        color: #1676d2;
+    }
+
+    .promise-sec__title {
+        margin-top: 12px;
+        font-size: 36px;
+        font-weight: 800;
+        line-height: 40px;
+        color: #102f5f;
+    }
+
+    .promise-sec__sub {
+        margin-top: 8px;
+        font-size: 22px;
+        font-weight: 700;
+        line-height: 33px;
+        color: #1676d2;
+    }
+
+    .promise-sec__text {
+        max-width: 508px;
+        margin-top: 8px;
+        font-size: 20px;
+        line-height: 28px;
+        color: #4c5c63;
+
+        b {
+            font-weight: 700;
+            color: #1676d2;
+        }
+    }
+
+    .promise-sec__visual {
+        grid-area: visual;
+        align-self: end;
+        display: block;
+        width: min(510px, 100%);
+        height: auto;
+        margin-left: -35px;
+    }
+
+    .promise-sec__quote {
+        grid-area: quote;
+        align-self: start;
+        position: relative;
+        margin-top: 4px;
+        padding: 19px 21px 32px 19px;
+        border-radius: 10px;
+        background: #fff;
+        font-size: 22px;
+        font-style: italic;
+        line-height: 30px;
+        color: #4c5c63;
+
+        &::before {
+            content: "";
+            position: absolute;
+            left: -19px;
+            top: 26px;
+            width: 1.5px;
+            height: 445px;
+            background: #4a97ba;
+        }
+
+        p + p {
+            margin-top: 30px;
+        }
+    }
+
+    .promise-sec__quote-icon {
+        float: left;
+        width: 38px;
+        height: 24px;
+        margin: 3px 8px 0 -11px;
+        fill: rgba(19, 94, 90, .8);
+    }
+
+    /* Below the two-column width: stack intro → quote → doctor */
+    @media (max-width: 1139.98px) {
+        .promise-sec {
+            background: radial-gradient(60% 30% at 50% 88%, rgba(255, 255, 255, .2) 30%, rgba(217, 241, 241, .5) 100%), #fff;
+        }
+
+        .promise-sec__inner {
+            grid-template-columns: minmax(0, 1fr);
+            grid-template-rows: auto;
+            grid-template-areas:
+                "intro"
+                "quote"
+                "visual";
+            justify-content: stretch;
+            padding: 32px 24px 4px;
+        }
+
+        .promise-sec__intro {
+            max-width: 640px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .promise-sec__text {
+            max-width: none;
+        }
+
+        .promise-sec__quote {
+            width: 100%;
+            max-width: 600px;
+            margin: 28px auto 32px;
+
+            &::before {
+                content: none;
+            }
+        }
+
+        .promise-sec__visual {
+            margin: 0 auto;
+        }
+    }
+
+    @media (max-width: 767.98px) {
+        .promise-sec {
+            margin-top: 28px;
+            border-radius: 20px;
+        }
+
+        .promise-sec:last-child {
+            margin-bottom: 28px;
+        }
+
+        /* mobile: doctor image sits between the intro text and the quote card */
+        .promise-sec__inner {
+            grid-template-areas:
+                "intro"
+                "visual"
+                "quote";
+            padding: 24px 16px 0;
+        }
+
+        .promise-sec__visual {
+            margin-top: 16px;
+        }
+
+        .promise-sec__label {
+            font-size: 16px;
+            line-height: 22px;
+        }
+
+        .promise-sec__title {
+            margin-top: 8px;
+            font-size: 28px;
+            line-height: 34px;
+        }
+
+        /* one line at every mobile width: scales with the 16px-gutter content width, capped at 18px */
+        .promise-sec__sub {
+            margin-top: 8px;
+            font-size: min(18px, calc((100vw - 32px) / 23));
+            line-height: 26px;
+            white-space: nowrap;
+        }
+
+        .promise-sec__text {
+            margin-top: 8px;
+            font-size: 17px;
+            line-height: 25px;
+        }
+
+        .promise-sec__quote {
+            margin: 0 auto 24px;
+            padding: 16px 16px 20px;
+            font-size: 16px;
+            line-height: 23px;
+
+            p + p {
+                margin-top: 14px;
+            }
+        }
+
+        .promise-sec__quote-icon {
+            width: 28px;
+            height: 18px;
+            margin: 2px 7px 0 0;
+        }
+    }
+
+    @media (max-width: 390px) {
+        .promise-sec__title {
+            font-size: 24px;
+            line-height: 30px;
+        }
+
+        .promise-sec__text {
+            font-size: 16px;
+            line-height: 23px;
+        }
+
+        .promise-sec__quote {
+            font-size: 15px;
+            line-height: 22px;
+        }
+    }
+}

@@ -1,0 +1,105 @@
+.countdowntimer {
+    display: contents;
+    margin-right: 10px;
+}
+
+span.countdowntimer {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+.modal-wrapper1 {
+    padding-top: 0 !important;
+}
+
+.header.header__v2 {
+    background-image: url("../../assets/images/vsl-header-bg/img_dt.avif");
+}
+
+.prfr-txt {
+    color: #fff;
+}
+
+.accordion p {
+    margin-bottom: 1.4em !important;
+}
+
+.header__badge .badge-txt {
+    padding-left: 0;
+    border-left: 0;
+}
+
+.modal-wrapper.exit-intent .modal-content {
+    background-image: url("../images/old-cpl2-bg.avif");
+    margin: 0 auto;
+}
+
+.modal-wrapper.exit-intent .modal-content .sub-content {
+    max-width: 750px;
+    margin: 0 auto 25px;
+}
+
+.modal-wrapper.exit-intent .modal-content .sub-content p {
+    font-size: 26px;
+}
+
+.modal-wrapper.exit-intent .modal-content .btns-row .close-modal,
+.modal-wrapper.exit-intent .modal-content .btns-row .prfr-btn {
+    max-width: 380px;
+}
+
+@media (min-width: 768px) {
+    .header__badge {
+        margin-top: .7em;
+    }
+
+    .header__badge .badge-img {
+        max-width: 60px;
+        flex: 0 0 60px;
+    }
+
+    .video__inner-wrapper {
+        max-width: 900px;
+    }
+
+    .bonus {
+        max-width: 360px;
+    }
+}
+
+@media screen and (max-width: 476px) {
+    .modal-wrapper.exit-intent .modal-content {
+        max-width: 98%;
+    }
+
+    .modal-wrapper.exit-intent .modal-content .heading {
+        padding-block: 12px;
+        margin-bottom: 15px;
+    }
+
+    .modal-wrapper.exit-intent .modal-content .subheading {
+        margin-bottom: 1.2em;
+    }
+
+    .modal-wrapper.exit-intent .modal-content .sub-content {
+        padding-inline: 1.5em;
+    }
+
+    .modal-wrapper.exit-intent .modal-content .sub-content p {
+        font-size: 20px;
+    }
+
+    .modal-wrapper.exit-intent .modal-content .sub-content br {
+        display: none;
+    }
+
+    .modal-wrapper.exit-intent .modal-content .btns-row .close-modal {
+        font-size: 23px;
+        padding: 15px;
+    }
+
+    .modal-wrapper.exit-intent .modal-content .btns-row .prfr-btn {
+        font-size: 20px;
+        padding: 10px 15px;
+    }
+}

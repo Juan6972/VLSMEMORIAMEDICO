@@ -1,0 +1,64 @@
+.header .doc-card img {
+    height: auto;
+}
+.meta-comment__options img {
+    height: auto;
+}
+.faq-box .faq-box__title {
+    background-color: #103d60;
+}
+.header .doc-card__notice {
+    display: none;
+}
+@media (max-width: 768px) {
+    header.full-screen .doc-card {
+        display: grid;
+        padding: 0 1em;
+        margin-bottom: 1em;
+    }
+    .header .doc-card {
+        display: grid;
+        grid-template-columns: 90px 1fr;
+        align-items: center;
+        column-gap: 15px;
+    }
+    .header .doc-card > :not(img):not(.doc-card__heading) {
+        grid-column: 1 / -1;
+    }
+    .header .doc-card img {
+        max-width: 90px;
+        margin: 0;
+    }
+    .header .doc-card .doc-card__heading {
+        text-align: left;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+        margin-bottom: 0;
+    }
+    .header .doc-card__heading + p {
+        margin-top: 1em;
+    }
+    .header .doc-card__notice {
+        display: block;
+        font-size: 1.05em;
+        line-height: 1.5;
+        text-align: center;
+        margin-bottom: 1em;
+    }
+    .header .doc-card__notice b {
+        color: #D40004;
+        text-transform: uppercase;
+    }
+    .header .doc-card__notice svg {
+        display: inline-block;
+        width: 1.1em;
+        height: 1.1em;
+        margin-right: 4px;
+        vertical-align: -.15em;
+        color: #D40004;
+    }
+}
+
+.header .doc-card .doc-card__bio {
+    text-align: left;
+}

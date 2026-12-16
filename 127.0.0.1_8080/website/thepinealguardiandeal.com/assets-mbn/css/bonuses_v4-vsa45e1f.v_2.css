@@ -1,0 +1,209 @@
+.bonuses-wrapper {
+    background-color: #103d60;
+    padding-top: 1.5em;
+    padding-bottom: 1.5em;
+    margin-bottom: 2em;
+    color: #fff;
+    font-family: "Mulish", sans-serif;
+    font-size: 18px;
+    text-align: center;
+}
+
+.bonus__title {
+    text-align: center;
+    font-size: 1.6em;
+    font-weight: bold;
+    margin-bottom: 1.2em;
+}
+
+.bonus__title span {
+    color: #FFD500;
+}
+
+.bonus__title u {
+    display: inline-block;
+    text-decoration: none;
+    border-bottom: 4px solid #FFD500;
+}
+
+.bonus__row {
+    display: flex;
+    flex-flow: column wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5em;
+}
+
+.bonus img {
+    display: block;
+    width: 100%;
+}
+
+.bonus .bonus__img {
+    border-radius: 15px;
+    border: 1px solid #FFD500;
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+    margin: 0 auto;
+    max-width: 270px;
+    overflow: hidden;
+}
+
+.bonus .bonus__badge {
+    font-size: 1.2em;
+    font-weight: 800;
+    color: #375C6D;
+    background-color: #FFD500;
+    border-radius: 15px;
+    display: inline-block;
+    margin: 15px auto 10px;
+    padding: 4px 2em;
+}
+
+.bonus .bonus__heading {
+    font-weight: 800;
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+.bonus .bonus__value {
+    font-weight: bold;
+    color: #FFD500;
+    margin-bottom: 5px;
+}
+
+@media screen and (min-width: 768px) {
+    .bonuses-wrapper {
+        padding-top: 2em;
+        padding-bottom: 1.5em;
+        font-size: 25px;
+    }
+
+    .bonus__title {
+        font-size: 2em;
+        margin-bottom: 1em;
+    }
+
+    .bonus__row {
+        flex-direction: row;
+        align-items: normal;
+    }
+
+    .bonus {
+        flex: 0 0 32%;
+        max-width: 350px;
+    }
+
+    .bonus .bonus__img {
+        border-radius: 25px;
+        border-width: 2px;
+        max-width: 100%;
+    }
+
+    .bonus .bonus__badge {
+        display: block;
+        border-radius: 25px;
+        max-width: 70%;
+        padding: 3px 10px;
+    }
+
+    .bonus .bonus__heading {
+        min-height: 75px;
+        font-size: 1em;
+    }
+
+    .bonus .bonus__heading.bonus__heading--sm {
+        min-height: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .bonuses-wrapper {
+        padding-top: 1.125rem;
+        padding-bottom: 2.5rem;
+    }
+
+    .bonus__title {
+        max-width: 10.43em;
+        margin: 0 auto .486em;
+        font-size: clamp(1.625rem, 8.454vw, 2.1875rem);
+        font-weight: 800;
+        line-height: 1.255;
+    }
+
+    .bonus__title u {
+        padding-bottom: .26em;
+        border-bottom-width: 2px;
+    }
+
+    .bonus__row {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 1.25rem;
+        max-width: 560px;
+        margin-inline: auto;
+        padding-left: .5625rem;
+        text-align: left;
+    }
+
+    .bonus__row .bonus {
+        --bonus-img-w: min(38.17vw, 158px);
+        position: relative;
+        display: grid;
+        grid-template-columns: var(--bonus-img-w) minmax(0, 1fr);
+        grid-template-rows: auto auto auto 1fr;
+        column-gap: .8667em;
+        flex: none;
+        max-width: none;
+        font-size: clamp(.65rem, 4.55vw - .2375rem, .9375rem);
+    }
+
+    .bonus .bonus__img {
+        grid-column: 1;
+        grid-row: 1 / -1;
+        align-self: start;
+        max-width: none;
+        margin: 1.1333em 0 0;
+        border-width: 2px;
+        border-radius: 1em;
+        box-shadow: none;
+    }
+
+    .bonus .bonus__badge {
+        position: absolute;
+        top: 0;
+        left: -.111em;
+        width: 7.222em;
+        max-width: none;
+        margin: 0;
+        padding: 0;
+        border-radius: 999px;
+        font-size: 1.2em;
+        line-height: 1.9444;
+        text-align: center;
+        color: #041741;
+    }
+
+    .bonus .bonus__heading {
+        grid-column: 2;
+        min-height: 0;
+        margin: .7333em 0 .2667em;
+        font-size: 1em;
+        line-height: 1.3333;
+    }
+
+    .bonus .bonus__value {
+        grid-column: 2;
+        margin: 0 0 .1667em;
+        font-weight: 800;
+        line-height: 1.2;
+        white-space: nowrap;
+    }
+
+    .bonus .bonus__desc {
+        grid-column: 2;
+        margin: 0;
+        font-size: clamp(.8125rem, 3.14vw + .125rem, .9375rem);
+        line-height: 1.255;
+    }
+}
